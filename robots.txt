@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yasute.cn/sitemap.xml

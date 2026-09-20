@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "9fac91181f5d9ae088ff2d78",
+  "owner": "gyhnusbwhx",
+  "repo": "page-4e0dbac4109ceeff98300d5a",
+  "title": "Shadowsocks",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "4e0dbac4109ceeff98300d5a",
+      "a": "Shadowsocks",
+      "b": "稳定全球clash加速器",
+      "entity": "Shadowsocks",
+      "brand": "Shadowsocks",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "6261e6a878d5c688ebb7794ac7a50ff9571cfb21064dccf1b9a0e969548f3f65",
+      "content": {
+        "primary_entity": "Shadowsocks",
+        "keyword1": "Shadowsocks",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统挑选客户端：Windows、macOS、Android、iOS 与路由器各有对应版本，先确认设备再选订阅。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "根据设备数量和流量需求选定套餐，再按客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "选好套餐，导入订阅",
+          "AI_DESCRIPTION": "，Shadowsocks 面向需要稳定跨区域连接的用户，提供基础版、旗舰版与团队版三档订阅，流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台，适合个人、家庭和小团队按需选择。",
+          "AI_FEATURES_INTRO": "从设备数量、每月流量和订阅周期三个维度比较，就能快速定位合适档位。",
+          "AI_FEATURES_TITLE": "选择前看三点",
+          "AI_FEATURE_TEXT_1": "手机、电脑、平板同时使用，按在线设备数挑档，基础版 3 台、旗舰版 5 台、团队版 20 台。",
+          "AI_FEATURE_TEXT_2": "按每月流量选：基础版 100GB、旗舰版 300GB、团队版 1000GB，超出需求可随时升级。",
+          "AI_FEATURE_TEXT_3": "月付灵活、年付更省，基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850，长期使用选年付。",
+          "AI_FEATURE_TITLE_1": "设备数量",
+          "AI_FEATURE_TITLE_2": "流量档位",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "先确定设备与流量，再按客户端文档导入订阅，几步即可开始使用。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "Shadowsocks 提供多档海外加速订阅，覆盖 Windows、macOS、Android、iOS 与路由器客户端，按设备数量和每月流量选择基础版、旗舰版或团队版。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选档",
+          "AI_HIGHLIGHT_1": "三档套餐可选，月付年付灵活",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线优化游戏",
+          "AI_HIGHLIGHT_3": "20 台设备团队版支持定制路由",
+          "AI_PLANS_INTRO": "基础版适合 3 台设备内轻度使用，旗舰版覆盖 5 台设备并含 IPLC 专线，团队版面向 20 台设备的高流量场景。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按设备数量和每月流量，从基础版、旗舰版、团队版中确定订阅档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备数量、流量和客户端系统要求，确认设备满足条件。",
+          "AI_STEP_TEXT_3": "参照客户端文档导入订阅地址，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择合适的服务档位",
+          "AI_STEP_TITLE_2": "查看设备适配要求",
+          "AI_STEP_TITLE_3": "按客户端文档配置订阅",
+          "AI_VISUAL_TITLE": "Shadowsocks 订阅选档",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。按年付分别仅需 ¥150、¥350、¥850。",
+          "AI_FAQ_ANSWER_2": "在所选套餐的设备数量上限内，手机、电脑、平板可同时连接。超出上限需升级套餐或减少在线设备数量。",
+          "AI_FAQ_ANSWER_3": "旗舰版包含 IPLC 专线游戏加速优化，适合对延迟敏感的游戏与实时应用；基础版使用普通线路节点池，适合日常浏览和流媒体。",
+          "AI_FAQ_ANSWER_4": "选择套餐后，将订阅链接或配置信息导入对应客户端，按客户端文档完成服务器地址、加密方式和端口的填写即可。",
+          "AI_FAQ_ANSWER_5": "旗舰版提供 7x24 优先工单支持，团队版配备专属客户经理服务，基础版通过常规工单渠道处理问题。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量和设备数量有什么区别？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "旗舰版的 IPLC 专线适合哪些场景？",
+          "AI_FAQ_QUESTION_4": "如何把订阅配置到客户端里？",
+          "AI_FAQ_QUESTION_5": "各套餐的支持服务有什么不同？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "yasute.cn",
+    "host": "yasute.cn"
+  },
+  "file_hashes": {
+    "index.html": "830a8ec48dc353519030e480c35b76ea775880986c7cd0cc318e78b1b5c68494",
+    "sitemap.xml": "86538b7bd88fab635bb0ef3e3a2e4f65170fcacb6cab3527025953f65d3aed6b",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "8211cdbcafd5c46663a06e15ec43b987576127f49ebc8aa5dca1150a45da0296",
+    "robots.txt": "7814a72feb9663d4ee0ad305d96a5c27a21a2c2d02aba6cc591d61013b6661f4",
+    "97af04edff327d516a33b3847a194497.txt": "43848f39e0a410aa53ee642258299648db7afc0002e0b403e72bed7e7404501f"
+  },
+  "revision": "de19477885cb086b87faac29b964f975e17db3ea2058d0655adedc9f8a64ccc6"
+}
